@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "name": "Wireless Headphones",
+    "price": 99,
+    "category": "Audio",
+    "description": "Noise-cancelling over-ear headphones."
+  },
+  {
+    "id": 2,
+    "name": "Smart Watch",
+    "price": 149,
+    "category": "Wearables",
+    "description": "Fitness and notification tracking."
+  },
+  {
+    "id": 3,
+    "name": "Laptop Sleeve",
+    "price": 29,
+    "category": "Accessories",
+    "description": "Protective padded sleeve for laptops."
+  },
+  {
+    "id": 4,
+    "name": "Mechanical Keyboard",
+    "price": 89,
+    "category": "Accessories",
+    "description": "Tactile keyboard with RGB lighting."
+  }
+]

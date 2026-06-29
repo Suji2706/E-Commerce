@@ -1,0 +1,53 @@
+[
+  {
+    "id": 1782725565353,
+    "customer": "Regular User",
+    "items": [
+      {
+        "id": 4,
+        "name": "Mechanical Keyboard",
+        "price": 89,
+        "category": "Accessories",
+        "description": "Tactile keyboard with RGB lighting.",
+        "quantity": 1
+      }
+    ],
+    "total": 89,
+    "status": "Placed",
+    "createdAt": "2026-06-29T09:32:45.353Z"
+  },
+  {
+    "id": 1782729718322,
+    "customer": "Regular User",
+    "items": [
+      {
+        "id": 1,
+        "name": "Wireless Headphones",
+        "price": 99,
+        "category": "Audio",
+        "description": "Noise-cancelling over-ear headphones.",
+        "quantity": 1
+      }
+    ],
+    "total": 99,
+    "status": "Placed",
+    "createdAt": "2026-06-29T10:41:58.322Z"
+  },
+  {
+    "id": 1782730310096,
+    "customer": "suji123",
+    "items": [
+      {
+        "id": 1,
+        "name": "Wireless Headphones",
+        "price": 99,
+        "category": "Audio",
+        "description": "Noise-cancelling over-ear headphones.",
+        "quantity": 1
+      }
+    ],
+    "total": 99,
+    "status": "Placed",
+    "createdAt": "2026-06-29T10:51:50.096Z"
+  }
+]
